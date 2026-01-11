@@ -1,0 +1,98 @@
+/* RESET SIMPLE */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  background: #0b0e14;
+  color: #e5e7eb;
+}
+
+/* HEADER */
+header {
+  padding: 20px 28px;
+  border-bottom: 1px solid #1f2933;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.subtitle {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-top: 4px;
+}
+
+/* MAIN LAYOUT */
+main {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  height: calc(100vh - 160px);
+}
+
+/* SECTIONS */
+section {
+  padding: 28px;
+  overflow-y: auto;
+}
+
+h2 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  opacity: 0.6;
+  margin-bottom: 16px;
+}
+
+/* STENO = SCÉNOGRAPHIQUE */
+.steno {
+  background: linear-gradient(180deg, #020617, #020617 60%, #020617ee);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 13px;
+  color: #9ca3af;
+  border-right: 1px solid #1f2933;
+}
+
+.steno pre {
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+/* TRANSCRIPTION = HUMAIN / DROIT */
+.translation {
+  background: #f9fafb;
+  color: #111827;
+}
+
+.translation p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 0 0 20px 0;
+}
+
+/* FOOTER */
+footer {
+  padding: 16px 28px;
+  border-top: 1px solid #1f2933;
+  display: flex;
+  gap: 12px;
+}
+
+footer button {
+  background: #111827;
+  color: #e5e7eb;
+  border: 1px solid #1f2933;
+  padding: 8px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+footer button:hover {
+  background: #1f2937;
+}

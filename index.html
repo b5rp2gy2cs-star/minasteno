@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>STENO </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="title">STENO </div>
+  <div class="subtitle">Audience judiciaire — transcription en temps réel</div>
+</header>
+
+<main>
+  <!-- CÔTÉ SCÉNOGRAPHIQUE / MACHINE -->
+  <section class="steno">
+    <h2>Entrée sténographique</h2>
+    <pre id="stenoStream"></pre>
+  </section>
+
+  <!-- CÔTÉ HUMAIN / DROIT -->
+  <section class="translation">
+    <h2>Transcription officielle</h2>
+    <div id="textStream"></div>
+  </section>
+</main>
+
+<footer>
+  <button>Corriger</button>
+  <button>Valider le segment</button>
+  <button>Marquer [INAUDIBLE]</button>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
